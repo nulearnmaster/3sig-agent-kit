@@ -1,3 +1,27 @@
+# <Site Name>
+
+> <One-line description>
+
+## Agent entry points
+
+- [agent.json](https://<domain>/.well-known/agent.json) — execution spec (required)
+- [README.md](https://<domain>/README.md) — agent-facing guide
+
+## Introduction and principles
+
+- [About](https://<domain>/about)
+- [Terms](https://<domain>/terms)
+- [Privacy policy](https://<domain>/privacy)
+
+## Cautions
+
+- The facts on this site are identical in HTML and in the API (single source of truth).
+- When citing, use the canonical URL.
+
+---
+
+## 한국어
+
 # <사이트 이름>
 
 > <한 줄 설명>

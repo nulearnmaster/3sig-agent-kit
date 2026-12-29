@@ -1,7 +1,37 @@
+# <Site Name> — Agent-Facing README
+
+This document is for agents to understand and use this site. The human-facing introduction is at `/about`.
+
+## Purpose
+
+<One paragraph on what this site provides>
+
+## What an agent can do
+
+- <capability 1> — <description>
+- <capability 2> — <description>
+
+## How to call it
+
+- Entry point: `/.well-known/agent.json`
+- Authentication: <none / API key / OAuth2>
+- Rate limit: <N> per minute
+
+## Cautions
+
+- <Citation rules, change rules, prohibitions>
+
+## Example
+
+<Call examples in a code block>
+
+---
+
+## 한국어
+
 # <사이트 이름> — 에이전트용 README
 
-이 문서는 에이전트가 이 사이트를 이해하고 사용하기 위한 것이다.
-인간용 소개는 `/about`에 있다.
+이 문서는 에이전트가 이 사이트를 이해하고 사용하기 위한 것이다. 인간용 소개는 `/about`에 있다.
 
 ## 목적
 

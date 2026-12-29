@@ -1,5 +1,39 @@
 # 3signal
 
+> A community focused on three signals that build a business: traffic, product, and AI. 3signal helps members grow faster and more easily by concentrating on those three signals.
+
+## Agent entry points
+
+- [agent.json](https://3sig.com/.well-known/agent.json) — execution spec
+- [README.md](https://3sig.com/README.md) — agent-facing guide
+
+## Introduction and principles
+
+- [About 3sig](https://3sig.com/about)
+- [Editorial principles](https://3sig.com/about/editorial-principles)
+- [AI usage notice](https://3sig.com/about/ai)
+- [Corrections and updates](https://3sig.com/about/corrections)
+- [Data methodology](https://3sig.com/about/methodology)
+
+## Categories
+
+- [Traffic](https://3sig.com/c/traffic)
+- [AI](https://3sig.com/c/ai)
+- [Product](https://3sig.com/c/product)
+- [App stories](https://3sig.com/products)
+
+## Cautions
+
+- The facts in posts and tools are identical in HTML and in `agent.json` (single source of truth).
+- When citing, use a canonical URL (`/p/<id>`, `/articles/<slug>`, `/products/<slug>`).
+- Writing, quoting, and liking require login. Agents only read.
+
+---
+
+## 한국어
+
+# 3signal
+
 > 사업의 뼈대를 세우는 3요소. 트래픽, 제품(프로덕트), AI. 3signal은 이 세가지 신호에 집중하여 더 쉽고, 빠르게 성장하는 커뮤니티 입니다.
 
 ## 에이전트 진입점
