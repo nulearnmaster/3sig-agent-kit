@@ -1,0 +1,27 @@
+{
+  "name": "<사이트 이름>",
+  "description": "<한 줄 설명>",
+  "version": "1.0.0",
+  "capabilities": [
+    {
+      "name": "search_content",
+      "description": "사이트의 글을 검색한다.",
+      "mode": "read_only",
+      "dry_run": false,
+      "idempotent": true
+    }
+  ],
+  "endpoints": {
+    "llms": "https://<도메인>/llms.txt",
+    "readme": "https://<도메인>/README.md"
+  },
+  "auth": { "type": "none", "scopes": [] },
+  "limits": { "requests_per_minute": 60 },
+  "policy": "https://<도메인>/terms",
+  "citation": {
+    "stable_urls": true,
+    "versioned_content": false,
+    "preferred_format": "canonical URL"
+  },
+  "state": { "session": false, "next_action_hint": false }
+}

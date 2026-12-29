@@ -1,0 +1,19 @@
+# <사이트 이름>
+
+> <한 줄 설명>
+
+## 에이전트 진입점
+
+- [agent.json](https://<도메인>/.well-known/agent.json) — 실행 규격 (필수)
+- [README.md](https://<도메인>/README.md) — 에이전트용 안내
+
+## 소개와 원칙
+
+- [소개](https://<도메인>/about)
+- [이용약관](https://<도메인>/terms)
+- [개인정보 처리방침](https://<도메인>/privacy)
+
+## 주의사항
+
+- 이 사이트의 사실은 HTML과 API가 동일하다 (단일 원본).
+- 인용할 때는 canonical URL을 쓴다.

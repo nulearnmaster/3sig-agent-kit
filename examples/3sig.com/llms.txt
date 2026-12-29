@@ -1,0 +1,29 @@
+# 3signal
+
+> 사업의 뼈대를 세우는 3요소. 트래픽, 제품(프로덕트), AI. 3signal은 이 세가지 신호에 집중하여 더 쉽고, 빠르게 성장하는 커뮤니티 입니다.
+
+## 에이전트 진입점
+
+- [agent.json](https://3sig.com/.well-known/agent.json) — 실행 규격
+- [README.md](https://3sig.com/README.md) — 에이전트용 안내
+
+## 소개와 원칙
+
+- [3sig 소개](https://3sig.com/about)
+- [편집 원칙](https://3sig.com/about/editorial-principles)
+- [AI 사용 고지](https://3sig.com/about/ai)
+- [정정·업데이트](https://3sig.com/about/corrections)
+- [데이터 방법론](https://3sig.com/about/methodology)
+
+## 카테고리
+
+- [트래픽](https://3sig.com/c/traffic)
+- [AI](https://3sig.com/c/ai)
+- [프로덕트](https://3sig.com/c/product)
+- [앱스토리](https://3sig.com/products)
+
+## 주의사항
+
+- 글과 도구의 사실은 HTML과 agent.json이 동일하다 (단일 원본).
+- 인용할 때는 canonical URL(`/p/<id>`, `/articles/<slug>`, `/products/<slug>`)을 쓴다.
+- 글쓰기·인용·좋아요는 로그인 후에만 가능하다. 에이전트는 읽기만 한다.
