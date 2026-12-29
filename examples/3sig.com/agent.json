@@ -5,14 +5,14 @@
   "capabilities": [
     {
       "name": "search_content",
-      "description": "3sig의 글과 도구를 검색한다. /search?q= 를 사용한다.",
+      "description": "Search posts and tools via /search?q= . NOTE: currently returns HTML (119KB), not JSON. Planned: /search.json?q= . See docs/spec.md Phase 1.",
       "mode": "read_only",
       "dry_run": false,
       "idempotent": true
     },
     {
       "name": "read_post",
-      "description": "글 하나의 본문을 읽는다. /p/<id> 또는 /articles/<slug> 형태의 안정적인 URL을 쓴다.",
+      "description": "Read one post at /p/<id> or /articles/<slug>. NOTE: currently HTML only. Planned: /p/<id>.md . See docs/spec.md Phase 1.",
       "mode": "read_only",
       "dry_run": false,
       "idempotent": true
@@ -23,13 +23,6 @@
       "mode": "read_only",
       "dry_run": false,
       "idempotent": true
-    },
-    {
-      "name": "cite_post",
-      "description": "인용할 때는 canonical URL을 쓴다. 인용 기능은 로그인 후 /compose?quote=<path> 로 동작한다.",
-      "mode": "read_only",
-      "dry_run": false,
-      "idempotent": true
     }
   ],
   "endpoints": {
@@ -37,13 +30,21 @@
     "readme": "https://3sig.com/README.md",
     "api": "https://3sig.com/search"
   },
-  "auth": { "type": "none", "scopes": [] },
-  "limits": { "requests_per_minute": 60 },
+  "auth": {
+    "type": "none",
+    "scopes": []
+  },
+  "limits": {
+    "requests_per_minute": 60
+  },
   "policy": "https://3sig.com/terms",
   "citation": {
     "stable_urls": true,
     "versioned_content": true,
     "preferred_format": "canonical URL"
   },
-  "state": { "session": false, "next_action_hint": false }
+  "state": {
+    "session": false,
+    "next_action_hint": false
+  }
 }

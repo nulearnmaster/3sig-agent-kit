@@ -113,3 +113,25 @@ python3 tools/validate_agent.py examples/3sig.com/agent.json
 ```
 
 통과해야 배포한다. 배포 후 `/.well-known/agent.json`이 200을 반환하는지 확인한다.
+
+## Phase 1 — First execution layer (3sig.com, 1–2 hours)
+
+Until these two endpoints exist, "less effort" is still zero:
+
+- `GET /search.json?q=` — structured search results (not HTML).
+- `GET /p/<id>.md` — one post as Markdown.
+
+Rules for Phase 1: return the same facts as the HTML (single source of truth),
+set `Content-Type` accordingly, and validate the manifest afterwards.
+
+---
+
+### Phase 1 — 첫 실행 층 (3sig.com, 1–2시간)
+
+아래 두 엔드포인트가 생기기 전에는 "노력의 감소"가 아직 0이다.
+
+- `GET /search.json?q=` — 구조화된 검색 결과 (HTML 아님).
+- `GET /p/<id>.md` — 글 하나를 Markdown으로.
+
+Phase 1 규칙: HTML과 동일한 사실(단일 원본)을 반환하고, `Content-Type`을
+맞추며, 이후 매니페스트를 검증한다.
