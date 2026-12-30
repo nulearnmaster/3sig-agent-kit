@@ -51,3 +51,31 @@ Click- and conversion-centric SEO metrics become meaningless in the agent era. R
 
 - 지표는 "사이트를 많이 방문하게"가 목적이 아니라 "작업을 성공하게"가 목적이다.
 - 측정 없이 배포하면 개선이 불가능하다. 배포 전 기준선을 남긴다.
+
+## Baseline — 2026-12-30, before Phase 1
+
+Full report: `docs/baseline-2026-12-30.md` (source: `~/Projects/owner-research-1230/agent-baseline/BASELINE.md`).
+27 runs (Sol · Glimmer · Qwen4 × tasks A–C × 3), read-only, 08:50–08:57 KST.
+
+- Success: 26/27 (Sol 9/9, Qwen4 9/9, Glimmer 8/9) — already saturated, so Phase 1 effect will show in tokens/calls/bytes, not success rate.
+- Median per run: 30,265 tokens, 6 tool calls, 645,175 bytes received — while the answer body is under 1 KB (`/p/40`: 729 B of 91,486 B HTML).
+- 23/27 runs scanned the whole sitemap; `agent.json` found 0/27, `llms.txt` 1/27. New endpoints must hook into places agents already go: sitemap, `robots.txt`, HTML `<link rel="alternate">`, and 404 pages.
+- Search: multi-word queries return 404 (HTML 45 KB); 7 of 10 search-using runs hit 404 and fell back to sitemap scanning. `/search.json` must return `200 + []` on zero results and search body text.
+- Phase 1 cannot fix: hand-encoded Korean URLs (only A–C failure), `/p/37` answered instead of canonical `/p/36`, and the source inconsistency on 갈비스 (meta: paid, body: free by default).
+
+Re-measure after deployment with `./run.sh` in `~/Projects/owner-research-1230/agent-baseline/`.
+
+---
+
+### 기준선 — 2026-12-30, Phase 1 배포 전
+
+전체 보고서: `docs/baseline-2026-12-30.md` (원본: `~/Projects/owner-research-1230/agent-baseline/BASELINE.md`).
+27판(Sol · Glimmer · Qwen4 × 과제 A–C × 3), 읽기 전용, 08:50–08:57 KST.
+
+- 성공: 26/27 (Sol 9/9, Qwen4 9/9, Glimmer 8/9) — 이미 포화 상태라 Phase 1 효과는 성공률이 아니라 토큰·호출·바이트에서 보일 것.
+- 한 판 중앙값: 토큰 30,265 · 도구 호출 6 · 받은 바이트 645,175 — 답 본문은 1 KB 안팎(`/p/40`: HTML 91,486 B 중 본문 729 B).
+- 27판 중 23판이 sitemap을 통째 훑음; `agent.json` 발견 0/27, `llms.txt` 1/27. 새 끝점은 에이전트가 이미 가는 곳(sitemap · robots.txt · HTML `<link rel="alternate">` · 404 본문)에 걸어야 한다.
+- 검색: 여러 낱말이면 404(HTML 45 KB); 검색을 쓴 10판 중 7판이 404를 받고 sitemap 훑기로 돌아감. `/search.json`은 0건에 `200 + []`를 주고 본문까지 찾아야 한다.
+- Phase 1로 못 고치는 것: 한글 주소 손 인코딩(유일한 A–C 실패), `/p/37`을 정식 주소로 답함, 갈비스 원본 모순(meta: 유료 / 본문: 기본 무료).
+
+배포 후 `~/Projects/owner-research-1230/agent-baseline/`에서 `./run.sh`로 같은 과제를 다시 잰다.
